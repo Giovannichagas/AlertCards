@@ -16,6 +16,14 @@ export const Colors = {
     icon: '#687076',
     tabIconDefault: '#687076',
     tabIconSelected: tintColorLight,
+
+     bg: "#F6F1E6",        // bege claro
+      card: "#FFFFFF",
+      Text: "#2B2B2B",
+      muted: "#6B6B6B",
+      border: "#D8CFC2",
+      primary: "#3F3D38",   // cinza escuro neutro
+      primaryText: "#FFFFFF",
   },
   dark: {
     text: '#ECEDEE',
@@ -26,6 +34,8 @@ export const Colors = {
     tabIconSelected: tintColorDark,
   },
 };
+
+export const CARD_RATIO = 2.5 / 3.5; // proporção de carta (poker)
 
 export const Fonts = Platform.select({
   ios: {
